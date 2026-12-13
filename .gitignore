@@ -45,3 +45,21 @@ next-env.d.ts
 # Google Cloud credentials
 /credentials/
 *.json.bak
+
+# Agent tooling installed locally
+/_bmad/
+/bmad/
+/.agent/
+/.claude/
+/.mcp.json
+/CLAUDE.md
+
+# Local build and test output
+/tsc_output*.txt
+/test_*.txt
+/test-output.json
+*.bak
+/_bmad-output/*.zip
+
+# Keep the env template (the existing ".env*" rule would hide it)
+!.env.example
